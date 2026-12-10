@@ -1,0 +1,126 @@
+{
+  "dataset_name": "Seed Image Samples",
+  "synthetic": true,
+  "records": [
+    {
+      "record_id": "SEED_IMG_001",
+      "seed_name": {
+        "common_name": "Tomato",
+        "scientific_name": "Solanum lycopersicum"
+      },
+      "category": "vegetable",
+      "germination_stage": "dormant",
+      "germination_progress_pct": 0,
+      "confidence_score": 0.98,
+      "observed_visual_traits": "Small dry pale-tan oval seeds with fuzzy margins; no roots or shoots.",
+      "soil_or_substrate_temp_c": "20–26 °C",
+      "moisture_and_soaking_tip": "Keep dry until sowing; then maintain evenly moist, well-drained medium.",
+      "light_and_depth_tip": "Sow about 5 mm deep; darkness before emergence, bright light afterward.",
+      "troubleshooting_tip": "Check seed freshness, warmth, and even moisture; avoid saturation.",
+      "image_reference": "seed_images/SEED_IMG_001_tomato_dormant.webp"
+    },
+    {
+      "record_id": "SEED_IMG_002",
+      "seed_name": {
+        "common_name": "Chickpea",
+        "scientific_name": "Cicer arietinum"
+      },
+      "category": "pulse",
+      "germination_stage": "radicle_emerged",
+      "germination_progress_pct": 45,
+      "confidence_score": 0.96,
+      "observed_visual_traits": "Swollen cream-beige seeds with split coats and thick white radicles about 5–10 mm; damp surface, no obvious mold.",
+      "soil_or_substrate_temp_c": "18–24 °C",
+      "moisture_and_soaking_tip": "Soak 8–12 hours, drain well, then keep substrate moist and aerated.",
+      "light_and_depth_tip": "Sow 3–5 cm deep; darkness before emergence, light afterward.",
+      "troubleshooting_tip": "Avoid handling exposed roots; improve drainage if roots soften or brown.",
+      "image_reference": "seed_images/SEED_IMG_002_chickpea_radicle_emerged.webp"
+    },
+    {
+      "record_id": "SEED_IMG_003",
+      "seed_name": {
+        "common_name": "Mung bean",
+        "scientific_name": "Vigna radiata"
+      },
+      "category": "pulse",
+      "germination_stage": "cotyledon_emerging",
+      "germination_progress_pct": 72,
+      "confidence_score": 0.95,
+      "observed_visual_traits": "Green beans with split coats, white hypocotyls and small pale yellow-green cotyledons emerging; uneven sprout stages.",
+      "soil_or_substrate_temp_c": "24–30 °C",
+      "moisture_and_soaking_tip": "Soak 6–8 hours and drain; keep moist but not flooded.",
+      "light_and_depth_tip": "Sow 2–3 cm deep; light after emergence.",
+      "troubleshooting_tip": "Increase light if seedlings stretch; remove moldy or soft seeds.",
+      "image_reference": "seed_images/SEED_IMG_003_mung_bean_cotyledon_emerging.webp"
+    },
+    {
+      "record_id": "SEED_IMG_004",
+      "seed_name": {
+        "common_name": "Wheat",
+        "scientific_name": "Triticum aestivum"
+      },
+      "category": "cereal",
+      "germination_stage": "early_sprout",
+      "germination_progress_pct": 92,
+      "confidence_score": 0.97,
+      "observed_visual_traits": "Tan grains with white seminal root clusters and upright pale-green shoots about 25–45 mm; moist dark substrate.",
+      "soil_or_substrate_temp_c": "15–22 °C",
+      "moisture_and_soaking_tip": "No soaking needed; water gently and ensure drainage.",
+      "light_and_depth_tip": "Sow 2–3 cm deep; bright light after emergence.",
+      "troubleshooting_tip": "Check depth, moisture distribution, and airflow; avoid waterlogging.",
+      "image_reference": "seed_images/SEED_IMG_004_wheat_early_sprout.webp"
+    },
+    {
+      "record_id": "SEED_IMG_005",
+      "seed_name": {
+        "common_name": "Okra",
+        "scientific_name": "Abelmoschus esculentus"
+      },
+      "category": "vegetable",
+      "germination_stage": "imbibition",
+      "germination_progress_pct": 18,
+      "confidence_score": 0.78,
+      "observed_visual_traits": "Round swollen glossy gray-green seeds on very wet soil; coats mostly closed, with conspicuous pooled moisture. Species identity uncertain from appearance alone.",
+      "soil_or_substrate_temp_c": "25–32 °C",
+      "moisture_and_soaking_tip": "Soak 8–12 hours, drain and sow promptly; avoid standing water.",
+      "light_and_depth_tip": "Sow 2–3 cm deep; warm germination, then full light after emergence.",
+      "troubleshooting_tip": "Improve drainage; confirm species from labeled sample because appearance alone is inconclusive.",
+      "image_reference": "seed_images/SEED_IMG_005_okra_imbibition.webp"
+    },
+    {
+      "record_id": "SEED_IMG_006",
+      "seed_name": {
+        "common_name": "Radish",
+        "scientific_name": "Raphanus sativus"
+      },
+      "category": "vegetable",
+      "germination_stage": "early_sprout",
+      "germination_progress_pct": 96,
+      "confidence_score": 0.97,
+      "observed_visual_traits": "Vigorous seedlings with sturdy pale-green stems, broad bilobed green cotyledons and small first leaves; some seed coats remain attached.",
+      "soil_or_substrate_temp_c": "18–24 °C",
+      "moisture_and_soaking_tip": "No soaking; maintain even moisture with good drainage.",
+      "light_and_depth_tip": "Sow 1–1.5 cm deep; bright light after emergence.",
+      "troubleshooting_tip": "Increase light and spacing if leggy; improve airflow if stems collapse.",
+      "image_reference": "seed_images/SEED_IMG_006_radish_early_sprout.webp"
+    },
+    {
+      "record_id": "SEED_IMG_007",
+      "seed_name": {
+        "common_name": "Sunflower",
+        "scientific_name": "Helianthus annuus"
+      },
+      "category": "oilseed",
+      "germination_stage": "dormant",
+      "germination_progress_pct": 0,
+      "confidence_score": 0.82,
+      "observed_visual_traits": "Batch of dry pale tan elongated sunflower seeds on soil; no visible root or shoot.",
+      "soil_or_substrate_temp_c": "21–29 °C",
+      "moisture_and_soaking_tip": "Do not routinely soak; sow into evenly moist, well-drained substrate.",
+      "light_and_depth_tip": "Sow 2–3 cm deep; full bright light after emergence.",
+      "troubleshooting_tip": "Check seed freshness, warm conditions, and even moisture; avoid waterlogging.",
+      "image_reference": "seed_images/SEED_IMG_007_sunflower_dormant.avif"
+    }
+  ],
+  "note": "Images were supplied by the user and copied to seed_images/. Stage/species labels are dataset annotations; the okra identification is uncertain from appearance."
+}
