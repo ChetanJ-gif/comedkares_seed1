@@ -95,7 +95,7 @@ def list_seeds(
     category: str | None = Query(None, max_length=40),
     stage: str | None = Query(None, max_length=40),
     page: int = Query(1, ge=1), limit: int = Query(20, ge=1, le=100),
-) -> dict[str, Any] | JSONResponse:
+):
     if any(value is not None and not re.fullmatch(r"[A-Za-z0-9_-]{1,40}", value)
            for value in (category, stage)):
         return JSONResponse(status_code=400, content=envelope(error={
@@ -126,7 +126,7 @@ def list_seeds(
 
 
 @app.get("/api/seeds/{seed_id}")
-def get_seed(seed_id: str) -> dict[str, Any] | JSONResponse:
+def get_seed(seed_id: str):
     with connection() as db:
         row = db.execute("SELECT * FROM seeds WHERE id = ?", (seed_id,)).fetchone()
     if row is None:
@@ -155,7 +155,7 @@ def metrics() -> dict[str, Any]:
 
 
 @app.post("/api/analyze")
-async def analyze(file: UploadFile = File(...)) -> dict[str, Any] | JSONResponse:
+async def analyze(file: UploadFile = File(...)):
     if file.content_type not in ALLOWED_TYPES:
         return JSONResponse(status_code=400, content=envelope(error={
             "code": "UNSUPPORTED_MEDIA_TYPE", "message": "Upload a JPEG, PNG, WEBP, or AVIF sample image."
@@ -192,7 +192,7 @@ def list_analyses(page: int = Query(1, ge=1), limit: int = Query(20, ge=1, le=10
 
 
 @app.get("/api/analyses/{analysis_id}")
-def get_analysis(analysis_id: str) -> dict[str, Any] | JSONResponse:
+def get_analysis(analysis_id: str):
     with connection() as db:
         row = db.execute(
             "SELECT a.id,a.created_at,s.* FROM analyses a JOIN seeds s ON s.id=a.seed_id WHERE a.id = ?",
