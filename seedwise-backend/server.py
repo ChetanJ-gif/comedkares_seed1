@@ -1,5 +1,5 @@
 """Read-only API for the supplied Seedwise SQLite database."""
-from __future__ import annotations
+
 
 import hashlib
 import os
